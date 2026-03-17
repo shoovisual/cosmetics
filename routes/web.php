@@ -10,6 +10,7 @@ use App\Http\Controllers\Admin\AdminController as AdminDashboardController;
 use App\Http\Controllers\Admin\ProductController as AdminProductController;
 use App\Http\Controllers\Admin\SettingController as AdminSettingController;
 use App\Http\Controllers\Admin\AuthController as AdminAuthController;
+use App\Http\Controllers\Admin\BannerController as AdminBannerController;
 // ProductController already imported above
 
 Route::get('/', [HomeController::class, 'index'])->name('home');
@@ -61,5 +62,8 @@ Route::prefix('admin')->name('admin.')->group(function () {
         Route::get('/settings', [AdminSettingController::class, 'index'])->name('settings.index');
         Route::post('/settings', [AdminSettingController::class, 'update'])->name('settings.update');
         Route::put('/settings', [AdminSettingController::class, 'update']);
+
+        // Banner management
+        Route::resource('banners', AdminBannerController::class);
     });
 });

@@ -67,6 +67,12 @@
                     <span class="ml-auto bg-purple-100 text-purple-600 text-xs px-2 py-1 rounded-full">{{ \App\Models\Product::count() }}</span>
                 </a>
 
+                <a href="{{ route('admin.banners.index') }}"
+                   class="flex items-center space-x-3 px-4 py-3 rounded-lg transition-colors {{ request()->routeIs('admin.banners.*') ? 'bg-purple-50 text-purple-700 border-r-2 border-purple-600' : 'text-gray-600 hover:bg-gray-50 hover:text-gray-900' }}">
+                    <i class="bi bi-layout-three-columns text-lg"></i>
+                    <span class="font-medium">Banners</span>
+                </a>
+
                 <a href="#" class="flex items-center space-x-3 px-4 py-3 rounded-lg transition-colors text-gray-400 cursor-not-allowed">
                     <i class="bi bi-people text-lg"></i>
                     <span class="font-medium">Customers</span>

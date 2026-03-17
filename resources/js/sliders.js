@@ -63,7 +63,7 @@ document.addEventListener('DOMContentLoaded', function() {
                 nextArrow: showArrows ? '<button type="button" class="slick-next bg-white rounded-full shadow-lg hover:bg-gray-50 transition-colors"><i class="bi bi-chevron-right text-gray-600"></i></button>' : false,
                 responsive: [
                     {
-                        breakpoint: 820,
+                        breakpoint: 1080,
                         settings: {
                             arrows: false,
                             slidesToShow: 2,

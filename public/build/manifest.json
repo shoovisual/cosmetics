@@ -28,7 +28,7 @@
     "src": "node_modules/slick-carousel/slick/fonts/slick.woff"
   },
   "resources/css/app.css": {
-    "file": "assets/app-DRqv5DQ4.css",
+    "file": "assets/app-BIfgyKHb.css",
     "src": "resources/css/app.css",
     "isEntry": true,
     "names": [
@@ -36,7 +36,7 @@
     ]
   },
   "resources/js/app.js": {
-    "file": "assets/app-DrYXRty3.js",
+    "file": "assets/app-xSaDlZh1.js",
     "name": "app",
     "src": "resources/js/app.js",
     "isEntry": true
